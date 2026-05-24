@@ -1,0 +1,19 @@
+
+Name: Candidate_11
+
+Role: Full Stack Developer
+
+Experience: 1 Years
+
+Skills:
+Machine Learning, FastAPI, Angular, JavaScript, React
+
+Projects:
+- E-Commerce Platform
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

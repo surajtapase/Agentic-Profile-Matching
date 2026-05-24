@@ -1,0 +1,19 @@
+
+Name: Candidate_26
+
+Role: Software Engineer
+
+Experience: 8 Years
+
+Skills:
+GenAI, Angular, FastAPI, JavaScript, Java
+
+Projects:
+- AI Chatbot
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

@@ -1,0 +1,19 @@
+
+Name: Candidate_24
+
+Role: Backend Developer
+
+Experience: 6 Years
+
+Skills:
+Kubernetes, MongoDB, Vue, TypeScript, LangGraph, Node.js, REST API, FastAPI
+
+Projects:
+- RAG-based Search System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

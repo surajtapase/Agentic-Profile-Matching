@@ -1,0 +1,19 @@
+
+Name: Candidate_2
+
+Role: AI Engineer
+
+Experience: 9 Years
+
+Skills:
+LangChain, REST API, Vue, TypeScript, Angular
+
+Projects:
+- Resume Screening Tool
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

@@ -1,0 +1,19 @@
+
+Name: Candidate_15
+
+Role: Full Stack Developer
+
+Experience: 4 Years
+
+Skills:
+Python, FastAPI, REST API, Machine Learning, Node.js, GenAI, Angular
+
+Projects:
+- Banking Application
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

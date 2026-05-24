@@ -1,0 +1,19 @@
+
+Name: Candidate_9
+
+Role: AI Engineer
+
+Experience: 2 Years
+
+Skills:
+Node.js, Docker, Kubernetes, FastAPI, MongoDB, Vue, Django
+
+Projects:
+- Resume Screening Tool
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

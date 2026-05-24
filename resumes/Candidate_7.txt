@@ -1,0 +1,19 @@
+
+Name: Candidate_7
+
+Role: Python Developer
+
+Experience: 3 Years
+
+Skills:
+React, REST API, Angular, MongoDB, FastAPI, TypeScript, Vue
+
+Projects:
+- Resume Screening Tool
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

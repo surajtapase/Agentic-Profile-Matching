@@ -1,0 +1,19 @@
+
+Name: Candidate_27
+
+Role: Software Engineer
+
+Experience: 1 Years
+
+Skills:
+Angular, Python, Vue, React, Docker
+
+Projects:
+- Resume Screening Tool
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

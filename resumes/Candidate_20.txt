@@ -1,0 +1,19 @@
+
+Name: Candidate_20
+
+Role: Frontend Developer
+
+Experience: 10 Years
+
+Skills:
+SQL, Vue, GenAI, AWS, Node.js
+
+Projects:
+- Learning Management System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

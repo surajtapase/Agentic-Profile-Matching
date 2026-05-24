@@ -1,0 +1,19 @@
+
+Name: Candidate_18
+
+Role: Software Engineer
+
+Experience: 7 Years
+
+Skills:
+Machine Learning, LangChain, Python, GenAI, Vue, SQL, Django, REST API
+
+Projects:
+- CRM Application
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

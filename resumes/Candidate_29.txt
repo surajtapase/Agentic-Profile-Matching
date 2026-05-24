@@ -1,0 +1,19 @@
+
+Name: Candidate_29
+
+Role: Frontend Developer
+
+Experience: 3 Years
+
+Skills:
+Python, Machine Learning, LangGraph, Node.js, AWS, REST API
+
+Projects:
+- E-Commerce Platform
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

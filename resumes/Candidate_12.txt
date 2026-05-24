@@ -1,0 +1,19 @@
+
+Name: Candidate_12
+
+Role: AI Engineer
+
+Experience: 7 Years
+
+Skills:
+LangChain, React, Vue, GenAI, SQL, MongoDB, FastAPI
+
+Projects:
+- Banking Application
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

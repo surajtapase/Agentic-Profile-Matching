@@ -1,0 +1,19 @@
+
+Name: Candidate_1
+
+Role: Backend Developer
+
+Experience: 9 Years
+
+Skills:
+Angular, TypeScript, Django, FastAPI, Machine Learning
+
+Projects:
+- RAG-based Search System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

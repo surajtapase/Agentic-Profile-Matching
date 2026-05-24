@@ -1,0 +1,19 @@
+
+Name: Candidate_16
+
+Role: Backend Developer
+
+Experience: 9 Years
+
+Skills:
+GenAI, SQL, Angular, FastAPI, MongoDB, Python, JavaScript, Django
+
+Projects:
+- AI Chatbot
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

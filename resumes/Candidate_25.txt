@@ -1,0 +1,19 @@
+
+Name: Candidate_25
+
+Role: Python Developer
+
+Experience: 8 Years
+
+Skills:
+Java, Node.js, Docker, FastAPI, GenAI, JavaScript, Vue, MongoDB
+
+Projects:
+- RAG-based Search System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

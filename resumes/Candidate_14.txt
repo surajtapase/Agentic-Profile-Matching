@@ -1,0 +1,19 @@
+
+Name: Candidate_14
+
+Role: ML Engineer
+
+Experience: 1 Years
+
+Skills:
+SQL, Django, REST API, JavaScript, AWS, Docker, GenAI
+
+Projects:
+- Inventory Management System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

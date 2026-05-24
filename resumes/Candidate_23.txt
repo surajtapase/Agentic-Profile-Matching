@@ -1,0 +1,19 @@
+
+Name: Candidate_23
+
+Role: Software Engineer
+
+Experience: 9 Years
+
+Skills:
+Kubernetes, Angular, LangGraph, FastAPI, Django
+
+Projects:
+- Banking Application
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

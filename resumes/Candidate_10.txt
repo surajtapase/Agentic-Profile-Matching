@@ -1,0 +1,19 @@
+
+Name: Candidate_10
+
+Role: AI Engineer
+
+Experience: 3 Years
+
+Skills:
+TypeScript, Java, Vue, React, LangGraph, Docker
+
+Projects:
+- Inventory Management System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

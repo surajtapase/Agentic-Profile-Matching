@@ -1,0 +1,19 @@
+
+Name: Candidate_3
+
+Role: Python Developer
+
+Experience: 6 Years
+
+Skills:
+Kubernetes, Machine Learning, FastAPI, SQL, GenAI, React
+
+Projects:
+- E-Commerce Platform
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.

@@ -1,0 +1,19 @@
+
+Name: Candidate_6
+
+Role: Full Stack Developer
+
+Experience: 7 Years
+
+Skills:
+Django, Angular, Kubernetes, LangChain, GenAI, Java, LangGraph
+
+Projects:
+- Learning Management System
+
+Education:
+Bachelor of Engineering in Computer Science
+
+Summary:
+Experienced software professional with expertise in modern web
+development, APIs, databases, cloud technologies and software design.
